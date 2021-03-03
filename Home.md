@@ -228,18 +228,18 @@ This part is easy.
 
 Questions? Email me: [philip.white@colorado.edu](mailto:philip.white@colorado.edu)
 
-[Python]: https://outpw.gihub.io/img/PythonLogo.png
-[JupyterHub]: https://outpw.gihub.io/img/hublogo.png
-[instanceStop]: https://outpw.gihub.io/img/instanceStartStop.png
-[instanceType]: https://outpw.gihub.io/img/instanceType.png
-[instanceChoose]: https://outpw.gihub.io/img/instanceChoose.png
-[EBSvolume]: https://outpw.gihub.io/img/EBSvol.png
-[modVol]: https://outpw.gihub.io/img/modVol.png
-[modVol2]: https://outpw.gihub.io/img/modVol2.png
-[myStack]: https://outpw.gihub.io/img/hubStack.svg
-[hubAddress]: https://outpw.gihub.io/img/hubAddress.png
-[termLaunch]: https://outpw.gihub.io/img/termLaunch.png
-[rootls]: https://outpw.gihub.io/img/rootls.png
-[addUsers]: https://outpw.gihub.io/img/addUsers.png
-[notebookMem]: https://outpw.gihub.io/img/notebookMemory.png
-[volSize]: https://outpw.gihub.io/img/volSize.png
+[Python]: https://outpw.github.io/img/PythonLogo.png
+[JupyterHub]: https://outpw.github.io/img/hublogo.png
+[instanceStop]: https://outpw.github.io/img/instanceStartStop.png
+[instanceType]: https://outpw.github.io/img/instanceType.png
+[instanceChoose]: https://outpw.github.io/img/instanceChoose.png
+[EBSvolume]: https://outpw.github.io/img/EBSvol.png
+[modVol]: https://outpw.github.io/img/modVol.png
+[modVol2]: https://outpw.github.io/img/modVol2.png
+[myStack]: https://outpw.github.io/img/hubStack.svg
+[hubAddress]: https://outpw.github.io/img/hubAddress.png
+[termLaunch]: https://outpw.github.io/img/termLaunch.png
+[rootls]: https://outpw.github.io/img/rootls.png
+[addUsers]: https://outpw.github.io/img/addUsers.png
+[notebookMem]: https://outpw.github.io/img/notebookMemory.png
+[volSize]: https://outpw.github.io/img/volSize.png
