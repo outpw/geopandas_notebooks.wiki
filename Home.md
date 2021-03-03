@@ -5,7 +5,7 @@ JupyterHub is a great way to run basic Python coding workshops. People can come 
 ![Pandas Logo][JupyterHub]  
 
 ***
-Phil White, , Earth, Environment & Geospatial Librarian, University of Colorado Boulder  
+_Phil White_, Earth, Environment & Geospatial Librarian, University of Colorado Boulder  
 [philip.white@colorado.edu](mailto:philip.white@colorado.edu)
 
 ***
