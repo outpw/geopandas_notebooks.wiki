@@ -228,18 +228,18 @@ This part is easy.
 
 Questions? Email me: [philip.white@colorado.edu](mailto:philip.white@colorado.edu)
 
-[Python]: https://outpw.github.io/img/PythonLogo.png
-[JupyterHub]: https://outpw.github.io/img/hublogo.png
-[instanceStop]: https://outpw.github.io/img/instanceStartStop.png
-[instanceType]: https://outpw.github.io/img/instanceType.png
-[instanceChoose]: https://outpw.github.io/img/instanceChoose.png
-[EBSvolume]: https://outpw.github.io/img/EBSvol.png
-[modVol]: https://outpw.github.io/img/modVol.png
-[modVol2]: https://outpw.github.io/img/modVol2.png
+[Python]: https://outpw.github.io/tutorials/img/PythonLogo.png
+[JupyterHub]: https://outpw.github.io/tutorials/img/hublogo.png
+[instanceStop]: https://outpw.github.io/tutorials/img/instanceStartStop.png
+[instanceType]: https://outpw.github.io/tutorials/img/instanceType.png
+[instanceChoose]: https://outpw.github.io/tutorials/img/instanceChoose.png
+[EBSvolume]: https://outpw.github.io/tutorials/img/EBSvol.png
+[modVol]: https://outpw.github.io/tutorials/img/modVol.png
+[modVol2]: https://outpw.github.io/tutorials/img/modVol2.png
 [myStack]: https://outpw.github.io/img/hubStack.svg
-[hubAddress]: https://outpw.github.io/img/hubAddress.png
-[termLaunch]: https://outpw.github.io/img/termLaunch.png
-[rootls]: https://outpw.github.io/img/rootls.png
-[addUsers]: https://outpw.github.io/img/addUsers.png
-[notebookMem]: https://outpw.github.io/img/notebookMemory.png
-[volSize]: https://outpw.github.io/img/volSize.png
+[hubAddress]: https://outpw.github.io/tutorials/img/hubAddress.png
+[termLaunch]: https://outpw.github.io/tutorials/img/termLaunch.png
+[rootls]: https://outpw.github.io/tutorials/img/rootls.png
+[addUsers]: https://outpw.github.io/tutorials/img/addUsers.png
+[notebookMem]: https://outpw.github.io/tutorials/img/notebookMemory.png
+[volSize]: https://outpw.github.io/tutorials/img/volSize.png
