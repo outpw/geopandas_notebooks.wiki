@@ -1,6 +1,7 @@
 # Setting up a JupyterHub for Teaching Workshops on AWS
 
-JupyterHub is a great way to run basic Python coding workshops. People can come in and start coding with zero setup ahead of time on their own machines--all they need is a web browser. This page describes my method of setting up a JupyterHub on Amazon Web Services, adding workshop data to the JupyterHub, and distributing lessons to the participants as Jupyter Notebooks via GitHub.
+JupyterHub is a great way to run basic Python coding workshops. People can come in and start coding with zero setup ahead of time on their own machines--all they need is a web browser. This page describes my method of setting up a JupyterHub on Amazon Web Services, adding workshop data to the JupyterHub, and distributing lessons to the participants as Jupyter Notebooks via GitHub.  
+
 ![Pandas Logo][JupyterHub]  
 
 ***
