@@ -1,8 +1,3 @@
----
-title: JupyterHub Setup
-nav_order: 8
----
-
 # Setting up a JupyterHub for Teaching Workshops on AWS
 
 JupyterHub is a great way to run basic Python coding workshops. People can come in and start coding with zero setup ahead of time on their own machines--all they need is a web browser. This page describes my method of setting up a JupyterHub on Amazon Web Services, adding workshop data to the JupyterHub, and distributing lessons to the participants as Jupyter Notebooks via GitHub.
@@ -233,18 +228,18 @@ This part is easy.
 
 Questions? Email me: [philip.white@colorado.edu](mailto:philip.white@colorado.edu)
 
-[Python]: img/PythonLogo.png
-[JupyterHub]: img/hublogo.png
-[instanceStop]: img/instanceStartStop.png
-[instanceType]: img/instanceType.png
-[instanceChoose]: img/instanceChoose.png
-[EBSvolume]: img/EBSvol.png
-[modVol]: img/modVol.png
-[modVol2]: img/modVol2.png
-[myStack]: img/hubStack.svg
-[hubAddress]: img/hubAddress.png
-[termLaunch]: img/termLaunch.png
-[rootls]: img/rootls.png
-[addUsers]: img/addUsers.png
-[notebookMem]: img/notebookMemory.png
-[volSize]: img/volSize.png
+[Python]: https://outpw.gihub.io/img/PythonLogo.png
+[JupyterHub]: https://outpw.gihub.io/img/hublogo.png
+[instanceStop]: https://outpw.gihub.io/img/instanceStartStop.png
+[instanceType]: https://outpw.gihub.io/img/instanceType.png
+[instanceChoose]: https://outpw.gihub.io/img/instanceChoose.png
+[EBSvolume]: https://outpw.gihub.io/img/EBSvol.png
+[modVol]: https://outpw.gihub.io/img/modVol.png
+[modVol2]: https://outpw.gihub.io/img/modVol2.png
+[myStack]: https://outpw.gihub.io/img/hubStack.svg
+[hubAddress]: https://outpw.gihub.io/img/hubAddress.png
+[termLaunch]: https://outpw.gihub.io/img/termLaunch.png
+[rootls]: https://outpw.gihub.io/img/rootls.png
+[addUsers]: https://outpw.gihub.io/img/addUsers.png
+[notebookMem]: https://outpw.gihub.io/img/notebookMemory.png
+[volSize]: https://outpw.gihub.io/img/volSize.png
